@@ -57,18 +57,18 @@ section{padding:74px 0}.section-head{display:flex;justify-content:space-between;
 
 /* Elk beoordelingsonderdeel blijft rechtstreeks bereikbaar. */
 html{scroll-padding-top:140px}
-.topbar .nav{gap:20px;padding-block:12px}
+.topbar .nav{gap:10px 20px;padding-block:12px;flex-wrap:wrap}
 .topbar .brand,.topbar .nav-cta{flex-shrink:0}
-.topbar .nav-links{flex:1;min-width:0;flex-wrap:wrap;justify-content:center;gap:4px 16px}
+.topbar .nav-links{order:3;flex:1 0 100%;min-width:0;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
 .topbar .nav-links a{font-size:12px;line-height:1.6;white-space:nowrap;padding:4px 0}
-@media(max-width:680px){html{scroll-padding-top:95px}.topbar .nav{padding-block:0;gap:16px}.topbar .nav-links{flex:none;flex-wrap:nowrap;justify-content:flex-start;gap:0;max-height:calc(100dvh - 82px);overflow-y:auto;overscroll-behavior:contain}.topbar .nav-links a{font-size:13px;padding:12px}}
+@media(max-width:680px){html{scroll-padding-top:95px}.topbar .nav{padding-block:0;gap:16px;flex-wrap:nowrap}.topbar .nav-links{flex:none;flex-wrap:nowrap;justify-content:flex-start;gap:0;max-height:calc(100dvh - 82px);overflow-y:auto;overscroll-behavior:contain}.topbar .nav-links a{font-size:13px;padding:12px}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Ga naar de inhoud</a>
 <header class="topbar"><div class="wrap nav">
 <a class="brand" href="#home" aria-label="15 plus, naar de startpagina"><span class="brand-mark">15+</span><span>ONLINE, OFFLINE?<small>Jongeren & sociale media</small></span></a>
-<nav class="nav-links" id="navLinks" aria-label="Hoofdnavigatie"><a href="#home">Inleiding</a><a href="#vraagstuk">Vraagstuk</a><a href="#nieuwsbulletin">Nieuwsbulletin</a><a href="#podcast">Podcast</a><a href="#opzet">Onderzoeksopzet</a><a href="#onderzoek">Deelvragen</a><a href="#interview">Interviews</a><a href="#begrippen">Kernconcepten</a><a href="#paradigma">Paradigma</a><a href="#conclusies">Conclusie</a><a href="#groepsvideo">Groepsvideo</a><a href="#bijlagen">Bijlagen</a><a href="#bronnen">Bronnen</a></nav>
+<nav class="nav-links" id="navLinks" aria-label="Hoofdnavigatie"><a href="#vraagstuk">Vraagstuk</a><a href="#nieuwsbulletin">Nieuwsbulletin</a><a href="#podcast">Podcast</a><a href="#opzet">Onderzoeksopzet</a><a href="#onderzoek">Deelvragen</a><a href="#begrippen">Kernconcepten</a><a href="#interview">Interviews</a><a href="#paradigma">Paradigma</a><a href="#conclusies">Conclusie</a><a href="#groepsvideo">Groepsvideo</a><a href="#bijlagen">Bijlagen</a><a href="#bronnen">Bronnen</a></nav>
 <a class="nav-cta" href="#conclusies">Bekijk de conclusie <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false" aria-controls="navLinks">☰</button>
 </div></header>
 <main id="main">
