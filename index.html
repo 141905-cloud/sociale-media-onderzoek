@@ -73,7 +73,7 @@ html{scroll-padding-top:140px}
 <a class="skip-link" href="#main">Ga naar de inhoud</a>
 <header class="topbar"><div class="wrap nav">
 <a class="brand" href="#home" aria-label="15+? Beschermen of beperken? Naar de startpagina"><span class="brand-mark">15+?</span><span class="brand-copy"><span class="brand-title">Beschermen of beperken?</span><small>Jongeren & sociale media</small></span></a>
-<nav class="nav-links" id="navLinks" aria-label="Hoofdnavigatie"><a href="#vraagstuk">Vraagstuk</a><a href="#nieuwsbulletin">Nieuwsbulletin</a><a href="#podcast">Podcast</a><a href="#opzet">Onderzoeksopzet</a><a href="#onderzoek">Deelvragen</a><a href="#begrippen">Kernconcepten</a><a href="#interview">Interviews</a><a href="#paradigma">Paradigma</a><a href="#conclusies">Conclusie</a><a href="#groepsvideo">Groepsvideo</a><a href="#bijlagen">Bijlagen</a><a href="#bronnen">Bronnen</a></nav>
+<nav class="nav-links" id="navLinks" aria-label="Hoofdnavigatie"><a href="#vraagstuk">Vraagstuk</a><a href="#nieuwsbulletin">Nieuwsbulletin</a><a href="#podcast">Podcast</a><a href="#opzet">Onderzoeksopzet</a><a href="#onderzoek">Deelvragen</a><a href="#begrippen">Kernconcepten</a><a href="#interview">Interviews</a><a href="#paradigma">Paradigma</a><a href="#conclusies">Conclusie</a><a href="#advies">Video’s</a><a href="#bijlagen">Bijlagen</a><a href="#bronnen">Bronnen</a></nav>
 <a class="nav-cta" href="#conclusies">Bekijk de conclusie <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false" aria-controls="navLinks">☰</button>
 </div></header>
 <main id="main">
@@ -300,9 +300,9 @@ html{scroll-padding-top:140px}
 
 <section id="advies" style="background:var(--white)"><div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(24px,5vw,75px)">
 <div style="flex:1 1 320px;max-width:510px"><span class="section-kicker">Video · 1 min 17 sec</span>
-<h2 style="font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:15px 0">Onze aanbevelingen en advies voor vervolgonderzoek</h2>
+<h2 style="font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:15px 0">Groepsaanbeveling</h2>
 <p>In deze video delen we ons advies en vertellen we wat je verder zou kunnen onderzoeken.</p>
-<a style="color:var(--blue)" href="advies.mp4">Open de video apart (MP4)</a></div>
+<a style="color:var(--blue)" href="advies.mp4">Open de video apart (MP4)</a><div class="section-links"><a href="#groepsvideo">Naar de groepsvideo – Onze terugblik ↓</a></div></div>
 <video controls playsinline preload="metadata" aria-label="Onze aanbevelingen en advies voor vervolgonderzoek" width="478" height="850" style="display:block;width:min(100%,330px);height:auto;border-radius:22px;background:var(--ink);box-shadow:var(--shadow)" src="advies.mp4#t=0.1"></video>
 </div></section>
 <section id="groepsvideo"><div class="wrap">
@@ -480,6 +480,6 @@ const menuToggle=document.getElementById('menuToggle'),navLinks=document.getElem
 menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');menuToggle.textContent=open?'×':'☰'});
 navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Menu openen');menuToggle.textContent='☰'}));
 const backtop=document.getElementById('backtop');window.addEventListener('scroll',()=>backtop.classList.toggle('show',window.scrollY>500),{passive:true});backtop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-const sections=[...document.querySelectorAll('main section[id]')],anchors=[...document.querySelectorAll('.nav-links a')];const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)anchors.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>observer.observe(section));
+const sections=[...document.querySelectorAll('main section[id]')],anchors=[...document.querySelectorAll('.nav-links a')];const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)anchors.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+(entry.target.id==='groepsvideo'?'advies':entry.target.id)))}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>observer.observe(section));
 </script>
 </body></html>
